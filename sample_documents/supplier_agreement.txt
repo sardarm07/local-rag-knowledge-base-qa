@@ -1,0 +1,64 @@
+SUPPLIER AGREEMENT
+
+This Supplier Agreement ("Agreement") is entered into between Acme Industries Ltd.
+("Buyer") and Northwind Components GmbH ("Supplier"), effective 1 January 2025.
+
+1. SCOPE OF SUPPLY
+The Supplier agrees to manufacture and deliver the components listed in Schedule A
+in accordance with the technical specifications attached as Schedule B. All deliveries
+shall be made DAP (Delivered at Place) to the Buyer's warehouse in Hamburg, Germany,
+unless otherwise agreed in writing.
+
+2. PRICING
+Unit prices are fixed in Schedule A for the first twelve (12) months of this Agreement.
+Thereafter, prices may be adjusted once per calendar year, with at least sixty (60) days
+written notice, and the cumulative adjustment in any single year shall not exceed 5%.
+
+3. PAYMENT TERMS
+The Buyer shall pay all undisputed invoices within thirty (30) days from the invoice
+date. Payments shall be made by bank transfer in EUR to the account designated by the
+Supplier. Late payments may be subject to interest at the statutory rate applicable
+under German law. Disputed invoices must be raised in writing within ten (10) business
+days of receipt, after which the right to dispute is waived.
+
+4. QUALITY AND INSPECTION
+All goods shall conform to the agreed specifications and to applicable EU directives.
+The Buyer is entitled to inspect goods within fifteen (15) business days of delivery
+and reject any non-conforming items. Rejected goods will be replaced or credited at
+the Supplier's expense within twenty (20) business days of notification.
+
+5. WARRANTIES
+The Supplier warrants that all goods are free from defects in material and workmanship
+for a period of twenty-four (24) months from the date of delivery. This warranty does
+not cover damage caused by misuse, unauthorized modification, or normal wear and tear.
+
+6. CONFIDENTIALITY
+Each party agrees to treat as confidential any non-public information disclosed by the
+other party in connection with this Agreement, for a period of five (5) years after
+termination. Confidential information may only be disclosed to employees and
+subcontractors who need to know it and who are bound by equivalent obligations.
+
+7. TERM AND TERMINATION
+This Agreement has an initial term of three (3) years and shall automatically renew
+for successive one-year periods unless either party gives written notice of
+non-renewal at least one hundred and twenty (120) days before the renewal date.
+Either party may terminate for material breach if the breach is not cured within
+thirty (30) days of written notice.
+
+8. LIABILITY
+Each party's total aggregate liability under this Agreement shall not exceed the
+total amounts paid or payable in the twelve (12) months preceding the event giving
+rise to the claim. Neither party shall be liable for indirect, incidental, or
+consequential damages, including loss of profits or loss of business opportunity.
+
+9. FORCE MAJEURE
+Neither party shall be liable for delay or failure to perform caused by events beyond
+its reasonable control, including natural disasters, war, government actions, or
+labor strikes affecting third parties. The affected party must notify the other
+within five (5) business days and use reasonable efforts to mitigate the impact.
+
+10. GOVERNING LAW AND DISPUTE RESOLUTION
+This Agreement is governed by the laws of the Federal Republic of Germany. Any
+dispute that cannot be resolved through good-faith negotiation within thirty (30)
+days shall be submitted to arbitration in Hamburg under the rules of the German
+Institution of Arbitration (DIS).

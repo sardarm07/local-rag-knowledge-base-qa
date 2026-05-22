@@ -1,0 +1,60 @@
+ACME INDUSTRIES — ACCOUNTS PAYABLE POLICY
+Document ID: FIN-AP-002
+Version: 4.1
+Effective date: 15 March 2025
+
+1. PURPOSE
+This policy defines how Acme Industries processes incoming invoices from third-party
+suppliers and the standard payment terms that apply to all supplier relationships
+unless a signed agreement specifies otherwise.
+
+2. STANDARD PAYMENT TERMS
+The default payment term for all suppliers is Net 30, calculated from the date the
+invoice is received by the Accounts Payable team. Suppliers with whom Acme has a
+signed master agreement follow the payment terms specified in that agreement, which
+override this policy.
+
+3. INVOICE SUBMISSION
+Suppliers must submit invoices electronically to invoices@acme.example via PDF
+attachment. Each invoice must include:
+  - The Acme purchase order (PO) number
+  - A clear description of the goods or services delivered
+  - VAT/tax identifier of the supplier
+  - Bank details for payment
+
+Invoices missing any of these fields will be returned to the supplier within five
+(5) business days and the payment clock resets when the corrected invoice is
+received.
+
+4. APPROVAL WORKFLOW
+Invoices below EUR 5,000 are approved by the requesting department head. Invoices
+between EUR 5,000 and EUR 50,000 require additional approval from the Finance
+Manager. Invoices above EUR 50,000 require approval from the Chief Financial
+Officer. The full approval chain must be completed before payment is scheduled.
+
+5. PAYMENT SCHEDULE
+Payment runs are executed every Tuesday and Friday. An invoice approved before the
+business cutoff on Monday will be included in the Tuesday run; an invoice approved
+before the cutoff on Thursday will be included in the Friday run.
+
+6. LATE PAYMENTS
+If Acme fails to pay an undisputed invoice within the agreed payment term, the
+supplier is entitled to charge interest in accordance with applicable law. For
+suppliers based in the European Union, the statutory interest rate under
+Directive 2011/7/EU on combating late payment in commercial transactions applies.
+
+7. DISPUTED INVOICES
+If Acme disputes all or part of an invoice, it will notify the supplier in writing
+within ten (10) business days of receipt. The undisputed portion will still be paid
+within the standard payment term. The disputed portion will be paid within ten (10)
+business days after the dispute is resolved.
+
+8. EARLY-PAYMENT DISCOUNTS
+Where a supplier offers an early-payment discount (e.g. 2/10 Net 30 — 2% discount
+if paid within 10 days), Acme will take the discount whenever cash-flow conditions
+permit, subject to approval by the Finance Manager.
+
+9. EXCEPTIONS
+Any deviation from this policy — including extended payment terms, advance
+payments, or non-standard currencies — requires written approval from the Chief
+Financial Officer and must be documented in the supplier master record.

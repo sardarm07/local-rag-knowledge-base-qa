@@ -1,0 +1,62 @@
+ACME INDUSTRIES — EMPLOYEE HANDBOOK (EXCERPT)
+Last updated: 1 April 2025
+
+SECTION 1 — WORKING HOURS
+The standard working week at Acme is 40 hours, typically Monday through Friday,
+between 09:00 and 18:00 local time including a one-hour unpaid lunch break.
+Flexible start and end times are available with the agreement of the line manager,
+provided that the employee is available for core hours between 10:00 and 16:00.
+
+SECTION 2 — REMOTE WORK
+Employees may work remotely up to three (3) days per week. Fully remote
+arrangements are permitted only for roles explicitly designated as "remote-first"
+in the job description. All remote workers must:
+  - Maintain a secure, distraction-free workspace
+  - Use the company-issued laptop with the standard VPN and endpoint protection
+  - Be reachable on company communication channels during core hours
+  - Attend in-person team meetings at least once per quarter
+
+SECTION 3 — PAID TIME OFF
+Full-time employees accrue 25 days of paid annual leave per calendar year,
+accruing at a rate of approximately 2.08 days per month. Up to five (5) unused
+days may be carried over to the next year and must be used by 31 March. Leave
+requests of more than five consecutive days must be submitted at least four (4)
+weeks in advance.
+
+SECTION 4 — SICK LEAVE
+Employees who are unable to work due to illness must notify their line manager
+before 10:00 on the first day of absence. A medical certificate is required from
+the fourth (4th) consecutive day of absence. The first ten (10) sick days per
+year are paid at 100% of base salary; subsequent sick days are paid in
+accordance with statutory requirements.
+
+SECTION 5 — PARENTAL LEAVE
+Birthing parents are entitled to sixteen (16) weeks of paid parental leave at
+100% of base salary. Non-birthing parents are entitled to eight (8) weeks of
+paid parental leave at 100% of base salary. Both forms of leave must be taken
+within twelve (12) months of the child's birth or adoption.
+
+SECTION 6 — EXPENSES
+Business expenses incurred on Acme's behalf are reimbursed in accordance with
+the Travel & Expense Policy (FIN-TE-001). Receipts must be submitted via the
+expense portal within thirty (30) days of the expense being incurred.
+Reimbursement is processed in the next monthly payroll run after approval.
+
+SECTION 7 — CODE OF CONDUCT
+All employees are expected to act with honesty, integrity, and respect.
+Harassment, discrimination, or retaliation of any kind will result in
+disciplinary action up to and including termination. Concerns may be raised
+confidentially through the Ethics Hotline at ethics@acme.example.
+
+SECTION 8 — CONFIDENTIALITY
+Employees must protect confidential information belonging to Acme, its
+customers, and its suppliers, both during employment and for a period of
+twenty-four (24) months after employment ends. Confidential information
+includes business plans, pricing data, customer lists, source code, and any
+non-public technical information.
+
+SECTION 9 — TERMINATION
+Either Acme or the employee may terminate the employment relationship with
+written notice. The standard notice period is one (1) month during the first
+year of employment and three (3) months thereafter, unless a different period
+is specified in the employment contract.
