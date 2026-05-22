@@ -52,7 +52,7 @@ Open a terminal and leave this running:
 ```bash
 ollama serve
 ```
-(On macOS, launching the Ollama app starts the server automatically.)
+On macOS and Windows, launching the Ollama app (or running the Windows installer) starts the server automatically as a background process — you can skip `ollama serve` in that case.
 
 ### Pull the required models
 
@@ -75,14 +75,25 @@ ollama list
 
 ## 2. Install Python dependencies
 
-Python 3.10+ is required. A virtual environment is recommended:
+Python 3.10+ is required. A virtual environment is recommended.
 
+**macOS / Linux:**
 ```bash
 cd AIBEN_TASK
 python3 -m venv .venv
-source .venv/bin/activate          # Windows: .venv\Scripts\activate
+source .venv/bin/activate
 pip install -r requirements.txt
 ```
+
+**Windows (PowerShell):**
+```powershell
+cd AIBEN_TASK
+py -3 -m venv .venv
+.venv\Scripts\activate
+pip install -r requirements.txt
+```
+
+If `py -3` is not available, try `python -m venv .venv`.
 
 ---
 
@@ -122,7 +133,7 @@ Upload all of them and the app will index every format — or pick a subset.
 
 ### Ask questions
 1. Type a question in the main pane and click **"Ask"**.
-2. The app embeds your question, retrieves the top-4 most similar chunks
+2. The app embeds your question, retrieves the top-6 most similar chunks
    (cosine similarity ≥ 0.25), and sends them to the local LLM with a strict
    RAG prompt.
 3. The answer appears with inline citations such as
@@ -172,6 +183,7 @@ See `example_outputs/example_questions.md` for the full list and
 ```
 AIBEN_TASK/
 ├── app.py                      Streamlit UI entrypoint
+├── smoke_test.py               End-to-end pipeline smoke test
 ├── requirements.txt
 ├── README.md                   ← this file
 ├── MODEL_NOTES.md              Model choices, limitations, tradeoffs
@@ -183,7 +195,7 @@ AIBEN_TASK/
 │   ├── vector_store.py         ChromaDB persistent wrapper
 │   ├── retriever.py            query → top-k chunks
 │   └── generator.py            strict-RAG prompt → LLM call
-├── sample_documents/           3 sample files for testing
+├── sample_documents/           5 sample files across 3 formats
 ├── example_outputs/
 │   ├── example_questions.md
 │   └── example_outputs.md
@@ -200,6 +212,6 @@ AIBEN_TASK/
 | Sidebar says **"Missing models"** | `ollama pull nomic-embed-text:v1.5` and/or `ollama pull llama3.2:3b`. |
 | Answers always say "could not find enough information" | Documents not indexed yet, or your question is too far from the content. Try one of the example questions first. |
 | Generation is very slow | `llama3.2:3b` is the lightest model. On low-RAM machines, the first call after a restart loads the model into memory and can take 30+ seconds. Subsequent calls are much faster. |
-| PDF imports as empty | The PDF is likely a scanned image; this prototype does not run OCR. Convert to text first (`pdftotext` or similar). |
+| PDF imports as empty | The PDF is likely a scanned image; this prototype does not run OCR. Run an OCR pass first with `ocrmypdf` (pip-installable on macOS, Linux, and Windows), or export the source document as a text-based PDF before uploading. |
 
 See `MODEL_NOTES.md` for design rationale and known limitations.
